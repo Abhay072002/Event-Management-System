@@ -118,7 +118,7 @@ const EditEvent = () => {
                                 )}
                             </div>
                            
-                            <button type="submit" className="btn btn-info w-100">
+                            <button type="submit" className="btn btn-primary w-100">
                                 Update Event
                             </button>
                         </form>
